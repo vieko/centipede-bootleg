@@ -1,0 +1,12 @@
+{
+  "startedAt": "2026-02-05T19:34:41.372Z",
+  "completedAt": "2026-02-05T19:40:59.681Z",
+  "durationSeconds": 378.309,
+  "status": "success",
+  "costUsd": 2.2559844999999994,
+  "specPath": "/Users/vieko/dev/centipede-game/.bonfire/specs/03-player.md",
+  "prompt": "implement these specs",
+  "model": "opus",
+  "cwd": "/Users/vieko/dev/centipede-game",
+  "sessionId": "8626135c-9056-40a6-abfb-23caee698de9"
+}

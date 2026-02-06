@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+:root {
+  --font-arcade: 'Press Start 2P', monospace;
+}
+
+@theme {
+  --font-arcade: var(--font-arcade);
+  --color-game-bg: #0a0a0a;
+  --color-game-green: #00cc44;
+  --color-game-cyan: #00ffcc;
+  --color-game-red: #ff3333;
+  --color-game-orange: #ff6600;
+  --color-game-purple: #cc00ff;
+  --color-game-yellow: #ffcc00;
+  --color-game-pink: #ff66cc;
+  --color-game-blue: #6666ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #0a0a0a;
+  cursor: crosshair;
+}
+
+.font-arcade {
+  font-family: var(--font-arcade);
+}

@@ -1,0 +1,12 @@
+{
+  "startedAt": "2026-02-05T19:49:12.755Z",
+  "completedAt": "2026-02-05T19:55:35.650Z",
+  "durationSeconds": 382.895,
+  "status": "success",
+  "costUsd": 1.7146976999999999,
+  "specPath": "/Users/vieko/dev/centipede-game/.bonfire/specs/07-audio-polish.md",
+  "prompt": "implement these specs",
+  "model": "opus",
+  "cwd": "/Users/vieko/dev/centipede-game",
+  "sessionId": "58a799d0-71ab-4b62-9069-ba896abcb4d9"
+}
